@@ -1,0 +1,45 @@
+{
+  "sh1add": {
+    "encoding": "0010000----------010-----0110011",
+    "variable_fields": ["rd", "rs1", "rs2"],
+    "extension": ["rv_zba"],
+    "match": "0x20002033",
+    "mask": "0xfe00707f"
+  },
+  "add_uw": {
+    "encoding": "0000100----------000-----0111011",
+    "variable_fields": ["rd", "rs1", "rs2"],
+    "extension": ["rv64_zba"],
+    "match": "0x0800003b",
+    "mask": "0xfe00707f"
+  },
+  "mul": {
+    "encoding": "0000001----------000-----0110011",
+    "variable_fields": ["rd", "rs1", "rs2"],
+    "extension": ["rv_m", "rv_zmmul"],
+    "match": "0x02000033",
+    "mask": "0xfe00707f"
+  },
+  "csrrw": {
+    "encoding": "-----------------001-----1110011",
+    "variable_fields": ["rd", "rs1", "csr"],
+    "extension": ["rv_zicsr"],
+    "match": "0x00001073",
+    "mask": "0x0000707f"
+  },
+  "uret": {
+    "extension": ["rv_n"]
+  },
+  "cbo_clean": {
+    "encoding": "000000000001-----010000001111011",
+    "variable_fields": ["rs1"],
+    "extension": ["rv_zicbom", "rv_cmo"]
+  },
+  "vendor_op": {
+    "extension": ["rv_xcustom"]
+  },
+  "untagged_op": {
+    "encoding": "-------------------------------",
+    "extension": []
+  }
+}

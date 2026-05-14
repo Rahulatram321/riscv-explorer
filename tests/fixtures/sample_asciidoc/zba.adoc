@@ -1,0 +1,7 @@
+== "Zba" Extension
+
+The Zba extension depends on the Zbb extension for some profiles.
+
+include::zicbom.adoc[]
+
+RVA23 profile includes Zba and Zicsr.

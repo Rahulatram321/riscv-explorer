@@ -1,0 +1,8 @@
+== "Vector" Chapter
+
+=== Zve32x
+
+The Zve32x extension depends on V.
+The Zvkn extension is also referenced.
+
+include::vector_crypto.adoc[]

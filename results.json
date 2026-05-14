@@ -1,0 +1,2548 @@
+{
+  "tier1": {
+    "grouped_counts": {
+      "rv32_c": 1,
+      "rv32_c_f": 4,
+      "rv32_d_zfa": 2,
+      "rv32_zk": 10,
+      "rv32_zkn": 10,
+      "rv32_zknd": 2,
+      "rv32_zkne": 2,
+      "rv32_zknh": 6,
+      "rv64_a": 11,
+      "rv64_c": 10,
+      "rv64_d": 6,
+      "rv64_f": 4,
+      "rv64_h": 3,
+      "rv64_i": 15,
+      "rv64_m": 5,
+      "rv64_q": 4,
+      "rv64_q_zfa": 2,
+      "rv64_zacas": 1,
+      "rv64_zba": 5,
+      "rv64_zbb": 9,
+      "rv64_zbkb": 5,
+      "rv64_zbp": 5,
+      "rv64_zbs": 4,
+      "rv64_zcb": 1,
+      "rv64_zfh": 4,
+      "rv64_zk": 16,
+      "rv64_zkn": 16,
+      "rv64_zknd": 5,
+      "rv64_zkne": 4,
+      "rv64_zknh": 4,
+      "rv64_zkr": 1,
+      "rv64_zks": 5,
+      "rv_a": 11,
+      "rv_c": 23,
+      "rv_c_d": 4,
+      "rv_d": 26,
+      "rv_d_zfa": 8,
+      "rv_d_zfhmin": 2,
+      "rv_f": 26,
+      "rv_f_zfa": 7,
+      "rv_h": 13,
+      "rv_i": 37,
+      "rv_m": 8,
+      "rv_q": 30,
+      "rv_q_zfa": 7,
+      "rv_q_zfhmin": 2,
+      "rv_s": 2,
+      "rv_sdext": 1,
+      "rv_smrnmi": 1,
+      "rv_ssctr": 1,
+      "rv_svinval": 3,
+      "rv_svinval_h": 2,
+      "rv_system": 2,
+      "rv_u": 1,
+      "rv_v": 627,
+      "rv_zabha": 18,
+      "rv_zabha_zacas": 2,
+      "rv_zacas": 2,
+      "rv_zalasr": 8,
+      "rv_zawrs": 2,
+      "rv_zba": 3,
+      "rv_zbb": 17,
+      "rv_zbc": 3,
+      "rv_zbkb": 7,
+      "rv_zbkc": 2,
+      "rv_zbkx": 2,
+      "rv_zbp": 1,
+      "rv_zbs": 4,
+      "rv_zcb": 11,
+      "rv_zcmop": 1,
+      "rv_zcmp": 6,
+      "rv_zcmt": 1,
+      "rv_zfbfmin": 2,
+      "rv_zfh": 22,
+      "rv_zfh_zfa": 7,
+      "rv_zfhmin": 6,
+      "rv_zibi": 2,
+      "rv_zicbo": 4,
+      "rv_zicfiss": 2,
+      "rv_zicond": 2,
+      "rv_zicsr": 6,
+      "rv_zifencei": 1,
+      "rv_zimop": 2,
+      "rv_zk": 15,
+      "rv_zkn": 15,
+      "rv_zknh": 4,
+      "rv_zkr": 1,
+      "rv_zks": 15,
+      "rv_zksed": 2,
+      "rv_zksh": 2,
+      "rv_zvabd": 5,
+      "rv_zvbb": 16,
+      "rv_zvbc": 4,
+      "rv_zvfbdot32f": 1,
+      "rv_zvfbfmin": 2,
+      "rv_zvfbfwma": 2,
+      "rv_zvfofp4min": 1,
+      "rv_zvfofp8min": 3,
+      "rv_zvfqbdot8f": 2,
+      "rv_zvfqldot8f": 2,
+      "rv_zvfwbdot16bf": 1,
+      "rv_zvfwldot16bf": 1,
+      "rv_zvkg": 2,
+      "rv_zvkn": 23,
+      "rv_zvkned": 11,
+      "rv_zvknha": 3,
+      "rv_zvknhb": 3,
+      "rv_zvks": 14,
+      "rv_zvksed": 3,
+      "rv_zvksh": 2,
+      "rv_zvqbdot8i": 2,
+      "rv_zvqdotq": 7,
+      "rv_zvqldot8i": 2,
+      "rv_zvzip": 5
+    },
+    "multi_extension_instructions": [
+      {
+        "instruction": "AES32DSI",
+        "extension_tags": [
+          "rv32_zknd",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "AES32DSMI",
+        "extension_tags": [
+          "rv32_zknd",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "AES32ESI",
+        "extension_tags": [
+          "rv32_zkne",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "AES32ESMI",
+        "extension_tags": [
+          "rv32_zkne",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "AES64DS",
+        "extension_tags": [
+          "rv64_zknd",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64DSM",
+        "extension_tags": [
+          "rv64_zknd",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64ES",
+        "extension_tags": [
+          "rv64_zkne",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64ESM",
+        "extension_tags": [
+          "rv64_zkne",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64IM",
+        "extension_tags": [
+          "rv64_zknd",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64KS1I",
+        "extension_tags": [
+          "rv64_zknd",
+          "rv64_zkn",
+          "rv64_zkne",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "AES64KS2",
+        "extension_tags": [
+          "rv64_zknd",
+          "rv64_zkn",
+          "rv64_zkne",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "ANDN",
+        "extension_tags": [
+          "rv_zbb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkb"
+        ]
+      },
+      {
+        "instruction": "CLMUL",
+        "extension_tags": [
+          "rv_zbc",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkc"
+        ]
+      },
+      {
+        "instruction": "CLMULH",
+        "extension_tags": [
+          "rv_zbc",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkc"
+        ]
+      },
+      {
+        "instruction": "ORN",
+        "extension_tags": [
+          "rv_zbb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkb"
+        ]
+      },
+      {
+        "instruction": "PACK",
+        "extension_tags": [
+          "rv_zbkb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "PACKH",
+        "extension_tags": [
+          "rv_zbkb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "PACKW",
+        "extension_tags": [
+          "rv64_zbkb",
+          "rv64_zks",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "ROL",
+        "extension_tags": [
+          "rv_zbb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkb"
+        ]
+      },
+      {
+        "instruction": "ROLW",
+        "extension_tags": [
+          "rv64_zbb",
+          "rv64_zks",
+          "rv64_zkn",
+          "rv64_zk",
+          "rv64_zbkb"
+        ]
+      },
+      {
+        "instruction": "ROR",
+        "extension_tags": [
+          "rv_zbb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkb"
+        ]
+      },
+      {
+        "instruction": "RORI",
+        "extension_tags": [
+          "rv64_zbb",
+          "rv64_zks",
+          "rv64_zkn",
+          "rv64_zk",
+          "rv64_zbkb"
+        ]
+      },
+      {
+        "instruction": "RORIW",
+        "extension_tags": [
+          "rv64_zbb",
+          "rv64_zks",
+          "rv64_zkn",
+          "rv64_zk",
+          "rv64_zbkb"
+        ]
+      },
+      {
+        "instruction": "RORW",
+        "extension_tags": [
+          "rv64_zbb",
+          "rv64_zks",
+          "rv64_zkn",
+          "rv64_zk",
+          "rv64_zbkb"
+        ]
+      },
+      {
+        "instruction": "SHA256SIG0",
+        "extension_tags": [
+          "rv_zknh",
+          "rv_zkn",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "SHA256SIG1",
+        "extension_tags": [
+          "rv_zknh",
+          "rv_zkn",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "SHA256SUM0",
+        "extension_tags": [
+          "rv_zknh",
+          "rv_zkn",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "SHA256SUM1",
+        "extension_tags": [
+          "rv_zknh",
+          "rv_zkn",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG0",
+        "extension_tags": [
+          "rv64_zknh",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG0H",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG0L",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG1",
+        "extension_tags": [
+          "rv64_zknh",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG1H",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SHA512SIG1L",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SHA512SUM0",
+        "extension_tags": [
+          "rv64_zknh",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "SHA512SUM0R",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SHA512SUM1",
+        "extension_tags": [
+          "rv64_zknh",
+          "rv64_zkn",
+          "rv64_zk"
+        ]
+      },
+      {
+        "instruction": "SHA512SUM1R",
+        "extension_tags": [
+          "rv32_zknh",
+          "rv32_zk",
+          "rv32_zkn"
+        ]
+      },
+      {
+        "instruction": "SM3P0",
+        "extension_tags": [
+          "rv_zksh",
+          "rv_zks"
+        ]
+      },
+      {
+        "instruction": "SM3P1",
+        "extension_tags": [
+          "rv_zksh",
+          "rv_zks"
+        ]
+      },
+      {
+        "instruction": "SM4ED",
+        "extension_tags": [
+          "rv_zksed",
+          "rv_zks"
+        ]
+      },
+      {
+        "instruction": "SM4KS",
+        "extension_tags": [
+          "rv_zksed",
+          "rv_zks"
+        ]
+      },
+      {
+        "instruction": "VAESDF.VS",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESDF.VV",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESDM.VS",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESDM.VV",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESEF.VS",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESEF.VV",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESEM.VS",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESEM.VV",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESKF1.VI",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESKF2.VI",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VAESZ.VS",
+        "extension_tags": [
+          "rv_zvkned",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VANDN.VV",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VANDN.VX",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VBREV8.V",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VREV8.V",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VROL.VV",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VROL.VX",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VROR.VI",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VROR.VV",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VROR.VX",
+        "extension_tags": [
+          "rv_zvbb",
+          "rv_zvks",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VSHA2CH.VV",
+        "extension_tags": [
+          "rv_zvknha",
+          "rv_zvknhb",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VSHA2CL.VV",
+        "extension_tags": [
+          "rv_zvknha",
+          "rv_zvknhb",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VSHA2MS.VV",
+        "extension_tags": [
+          "rv_zvknha",
+          "rv_zvknhb",
+          "rv_zvkn"
+        ]
+      },
+      {
+        "instruction": "VSM3C.VI",
+        "extension_tags": [
+          "rv_zvksh",
+          "rv_zvks"
+        ]
+      },
+      {
+        "instruction": "VSM3ME.VV",
+        "extension_tags": [
+          "rv_zvksh",
+          "rv_zvks"
+        ]
+      },
+      {
+        "instruction": "VSM4K.VI",
+        "extension_tags": [
+          "rv_zvksed",
+          "rv_zvks"
+        ]
+      },
+      {
+        "instruction": "VSM4R.VS",
+        "extension_tags": [
+          "rv_zvksed",
+          "rv_zvks"
+        ]
+      },
+      {
+        "instruction": "VSM4R.VV",
+        "extension_tags": [
+          "rv_zvksed",
+          "rv_zvks"
+        ]
+      },
+      {
+        "instruction": "XNOR",
+        "extension_tags": [
+          "rv_zbb",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk",
+          "rv_zbkb"
+        ]
+      },
+      {
+        "instruction": "XPERM4",
+        "extension_tags": [
+          "rv_zbkx",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk"
+        ]
+      },
+      {
+        "instruction": "XPERM8",
+        "extension_tags": [
+          "rv_zbkx",
+          "rv_zkn",
+          "rv_zks",
+          "rv_zk"
+        ]
+      }
+    ]
+  },
+  "tier2": {
+    "summary": {
+      "matched": 76,
+      "json_only": 38,
+      "manual_only": 95,
+      "total_source": 114,
+      "total_manual": 131
+    },
+    "matched": [
+      {
+        "source": "rv32_c",
+        "target": "C",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv32_c_f",
+        "target": "C",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv32_d_zfa",
+        "target": "D",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv32_zk",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv32_zkn",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_c",
+        "target": "C",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_d",
+        "target": "D",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_f",
+        "target": "F",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_h",
+        "target": "H",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_i",
+        "target": "I",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_q_zfa",
+        "target": "Zfa",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zacas",
+        "target": "Zacas",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zba",
+        "target": "Zba",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zbb",
+        "target": "Zbkb",
+        "confidence": 0.85,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_zbkb",
+        "target": "Zbkb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zbp",
+        "target": "Zbs",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_zbs",
+        "target": "Zbs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zcb",
+        "target": "Zcb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zfh",
+        "target": "Zfh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv64_zk",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_zkn",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_zkr",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv64_zks",
+        "target": "Zbs",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_c",
+        "target": "C",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_c_d",
+        "target": "C",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_d",
+        "target": "D",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_d_zfa",
+        "target": "D",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_d_zfhmin",
+        "target": "D",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_f",
+        "target": "F",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_f_zfa",
+        "target": "F",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_h",
+        "target": "H",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_i",
+        "target": "I",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_q_zfa",
+        "target": "Zfa",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_q_zfhmin",
+        "target": "Zfhmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_sdext",
+        "target": "Zext",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_smrnmi",
+        "target": "Smrnmi",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_ssctr",
+        "target": "Smctr",
+        "confidence": 0.86,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_svinval",
+        "target": "Svinval",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_svinval_h",
+        "target": "H",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zabha",
+        "target": "Zabha",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zabha_zacas",
+        "target": "Zabha",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zacas",
+        "target": "Zacas",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zalasr",
+        "target": "Zalasr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zawrs",
+        "target": "Zawrs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zba",
+        "target": "Zba",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zbb",
+        "target": "Zbkb",
+        "confidence": 0.85,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zbc",
+        "target": "Zbc",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zbkb",
+        "target": "Zbkb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zbkc",
+        "target": "Zbkc",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zbkx",
+        "target": "Zbkx",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zbp",
+        "target": "Zbs",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zbs",
+        "target": "Zbs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zcb",
+        "target": "Zcb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zcmop",
+        "target": "Zcmop",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zcmp",
+        "target": "Zcmp",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zcmt",
+        "target": "Zcmt",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zfbfmin",
+        "target": "Zfbfmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zfh",
+        "target": "Zfh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zfh_zfa",
+        "target": "Zfa",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zfhmin",
+        "target": "Zfhmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zicbo",
+        "target": "Zicsr",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zicond",
+        "target": "Zicond",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zicsr",
+        "target": "Zicsr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zifencei",
+        "target": "Zifencei",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zimop",
+        "target": "Zimop",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zk",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zkn",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zkr",
+        "target": "Zkt",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zks",
+        "target": "Zbs",
+        "confidence": 0.833,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zvbc",
+        "target": "Zbc",
+        "confidence": 0.85,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zvfbfmin",
+        "target": "Zvfbfmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zvfbfwma",
+        "target": "Zvfbfwma",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "source": "rv_zvfofp4min",
+        "target": "Zvfbfmin",
+        "confidence": 0.84,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zvfofp8min",
+        "target": "Zvfbfmin",
+        "confidence": 0.84,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zvksh",
+        "target": "Zvfh",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      },
+      {
+        "source": "rv_zvzip",
+        "target": "Zip",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      }
+    ],
+    "json_only": [
+      {
+        "item": "rv32_zknd",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv32_zkne",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv32_zknh",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_a",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_m",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_q",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_zknd",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_zkne",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv64_zknh",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_a",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_m",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_q",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_s",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_system",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_u",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_v",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zibi",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zicfiss",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zknh",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zksed",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zksh",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvabd",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvbb",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvfbdot32f",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvfqbdot8f",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvfqldot8f",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvfwbdot16bf",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvfwldot16bf",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvkg",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvkn",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvkned",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvknha",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvknhb",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvks",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvksed",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvqbdot8i",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvqdotq",
+        "reason": "not found in scanned ISA manual references"
+      },
+      {
+        "item": "rv_zvqldot8i",
+        "reason": "not found in scanned ISA manual references"
+      }
+    ],
+    "manual_only": [
+      {
+        "item": "Sh1add",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sh2add",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sh3add",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha2",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha256sig0",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha256sig1",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha256sum0",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha256sum1",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig0",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig0h",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig0l",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig1",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig1h",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sig1l",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sum0",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sum0r",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sum1",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sha512sum1r",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shadow",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shared",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shcounterenw",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shgatpa",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shift",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shot",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shtvala",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shvsatpa",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shvstvala",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Shvstvecd",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sm3",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sm3p0",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sm3p1",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sm4ed",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sm4ks",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smcdeleg",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smcntrpmf",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smcsrind",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smdbltrp",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smepmp",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Smstateen",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ssccptr",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sscofpmf",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sscounterenw",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sscsrind",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ssdbltrp",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ssqosid",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ssstrict",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sstc",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sstvala",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sstvecd",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ssu64xl",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sv32",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sv39",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sv48",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Sv57",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Svadu",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Svnapot",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Svpbmt",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Svrsw60t59b",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Svvptc",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Xnor",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Xperm4",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Xperm8",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zaamo",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zalrsc",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zama",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zars",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zca",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zcd",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zce",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zcf",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zclsd",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zfinx",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zic64b",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ziccamoa",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ziccamoc",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ziccif",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zicclsm",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ziccrse",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zicntr",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zihintntl",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zihintpause",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zihpm",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zilsd",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zmmul",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zpm",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Ztso",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zve",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zve32f",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zve32x",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zve64f",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zve64x",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zvfhmin",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zvl",
+        "reason": "manual reference without source tag match"
+      },
+      {
+        "item": "Zvl128b",
+        "reason": "manual reference without source tag match"
+      }
+    ],
+    "manual_profiles": [
+      "RVA20",
+      "RVA22",
+      "RVA23"
+    ],
+    "catalog_mapping": [
+      {
+        "opcode_tag": "rv32_c",
+        "catalog_id": "c",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_c_f",
+        "catalog_id": "c",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_d_zfa",
+        "catalog_id": "d",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_zk",
+        "catalog_id": "zk",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_zkn",
+        "catalog_id": "zkn",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_zknd",
+        "catalog_id": "zknd",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_zkne",
+        "catalog_id": "zkne",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv32_zknh",
+        "catalog_id": "zknh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_a",
+        "catalog_id": "a",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_c",
+        "catalog_id": "c",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_d",
+        "catalog_id": "d",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_f",
+        "catalog_id": "f",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_h",
+        "catalog_id": "h",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_i",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv64_m",
+        "catalog_id": "m",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_q",
+        "catalog_id": "q",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_q_zfa",
+        "catalog_id": "q",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zacas",
+        "catalog_id": "zacas",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zba",
+        "catalog_id": "zba",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zbb",
+        "catalog_id": "zbb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zbkb",
+        "catalog_id": "zbkb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zbp",
+        "catalog_id": "zba",
+        "confidence": 0.8333333333333333,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv64_zbs",
+        "catalog_id": "zbs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zcb",
+        "catalog_id": "zcb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zfh",
+        "catalog_id": "zfh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zk",
+        "catalog_id": "zk",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zkn",
+        "catalog_id": "zkn",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zknd",
+        "catalog_id": "zknd",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zkne",
+        "catalog_id": "zkne",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zknh",
+        "catalog_id": "zknh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zkr",
+        "catalog_id": "zkr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv64_zks",
+        "catalog_id": "zks",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_a",
+        "catalog_id": "a",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_c",
+        "catalog_id": "c",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_c_d",
+        "catalog_id": "c",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_d",
+        "catalog_id": "d",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_d_zfa",
+        "catalog_id": "d",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_d_zfhmin",
+        "catalog_id": "d",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_f",
+        "catalog_id": "f",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_f_zfa",
+        "catalog_id": "f",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_h",
+        "catalog_id": "h",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_i",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_m",
+        "catalog_id": "m",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_q",
+        "catalog_id": "q",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_q_zfa",
+        "catalog_id": "q",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_q_zfhmin",
+        "catalog_id": "q",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_s",
+        "catalog_id": "s",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_sdext",
+        "catalog_id": "sdext",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_smrnmi",
+        "catalog_id": "smrnmi",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_ssctr",
+        "catalog_id": "ssctr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_svinval",
+        "catalog_id": "svinval",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_svinval_h",
+        "catalog_id": "h",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_system",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_u",
+        "catalog_id": "u",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_v",
+        "catalog_id": "v",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zabha",
+        "catalog_id": "zabha",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zabha_zacas",
+        "catalog_id": "zabha",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zacas",
+        "catalog_id": "zacas",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zalasr",
+        "catalog_id": "zalasr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zawrs",
+        "catalog_id": "zawrs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zba",
+        "catalog_id": "zba",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbb",
+        "catalog_id": "zbb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbc",
+        "catalog_id": "zbc",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbkb",
+        "catalog_id": "zbkb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbkc",
+        "catalog_id": "zbkc",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbkx",
+        "catalog_id": "zbkx",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zbp",
+        "catalog_id": "zba",
+        "confidence": 0.8333333333333333,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zbs",
+        "catalog_id": "zbs",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zcb",
+        "catalog_id": "zcb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zcmop",
+        "catalog_id": "zcmop",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zcmp",
+        "catalog_id": "zcmp",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zcmt",
+        "catalog_id": "zcmt",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zfbfmin",
+        "catalog_id": "zfbfmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zfh",
+        "catalog_id": "zfh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zfh_zfa",
+        "catalog_id": "zfa",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zfhmin",
+        "catalog_id": "zfhmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zibi",
+        "catalog_id": "zibi",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zicbo",
+        "catalog_id": "zicbom",
+        "confidence": 0.8666666666666667,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zicfiss",
+        "catalog_id": "zicfiss",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zicond",
+        "catalog_id": "zicond",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zicsr",
+        "catalog_id": "zicsr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zifencei",
+        "catalog_id": "zifencei",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zimop",
+        "catalog_id": "zimop",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zk",
+        "catalog_id": "zk",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zkn",
+        "catalog_id": "zkn",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zknh",
+        "catalog_id": "zknh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zkr",
+        "catalog_id": "zkr",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zks",
+        "catalog_id": "zks",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zksed",
+        "catalog_id": "zksed",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zksh",
+        "catalog_id": "zksh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvabd",
+        "catalog_id": "zvabd",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvbb",
+        "catalog_id": "zvbb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvbc",
+        "catalog_id": "zvbc",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvfbdot32f",
+        "catalog_id": "zvbdota",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zvfbfmin",
+        "catalog_id": "zvfbfmin",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvfbfwma",
+        "catalog_id": "zvfbfwma",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvfofp4min",
+        "catalog_id": "zvfofp8min",
+        "confidence": 0.88,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zvfofp8min",
+        "catalog_id": "zvfofp8min",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvfqbdot8f",
+        "catalog_id": "zvbdota",
+        "confidence": 0.82,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zvfqldot8f",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_zvfwbdot16bf",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_zvfwldot16bf",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_zvkg",
+        "catalog_id": "zvkg",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvkn",
+        "catalog_id": "zvkn",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvkned",
+        "catalog_id": "zvkned",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvknha",
+        "catalog_id": "zvknha",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvknhb",
+        "catalog_id": "zvknhb",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvks",
+        "catalog_id": "zvks",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvksed",
+        "catalog_id": "zvksed",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvksh",
+        "catalog_id": "zvksh",
+        "confidence": 0.95,
+        "reason": "normalized match"
+      },
+      {
+        "opcode_tag": "rv_zvqbdot8i",
+        "catalog_id": "zvbdota",
+        "confidence": 0.8333333333333333,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zvqdotq",
+        "catalog_id": "zvbdota",
+        "confidence": 0.8428571428571429,
+        "reason": "fuzzy match"
+      },
+      {
+        "opcode_tag": "rv_zvqldot8i",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      },
+      {
+        "opcode_tag": "rv_zvzip",
+        "catalog_id": null,
+        "confidence": 0.0,
+        "reason": "no match found"
+      }
+    ]
+  },
+  "coverage": {
+    "summary": {
+      "total_extensions": 220,
+      "fully_mapped": 65,
+      "partially_mapped": 6,
+      "unmapped": 149
+    },
+    "groups": [
+      {
+        "group": "base",
+        "total": 5,
+        "fully_mapped": 5,
+        "partially_mapped": 0,
+        "unmapped": 0
+      },
+      {
+        "group": "s_interrupt",
+        "total": 18,
+        "fully_mapped": 0,
+        "partially_mapped": 0,
+        "unmapped": 18
+      },
+      {
+        "group": "s_mem",
+        "total": 17,
+        "fully_mapped": 0,
+        "partially_mapped": 0,
+        "unmapped": 17
+      },
+      {
+        "group": "s_trap",
+        "total": 43,
+        "fully_mapped": 0,
+        "partially_mapped": 0,
+        "unmapped": 43
+      },
+      {
+        "group": "standard",
+        "total": 14,
+        "fully_mapped": 8,
+        "partially_mapped": 4,
+        "unmapped": 2
+      },
+      {
+        "group": "z_atomics",
+        "total": 5,
+        "fully_mapped": 4,
+        "partially_mapped": 0,
+        "unmapped": 1
+      },
+      {
+        "group": "z_bit",
+        "total": 4,
+        "fully_mapped": 4,
+        "partially_mapped": 0,
+        "unmapped": 0
+      },
+      {
+        "group": "z_caches",
+        "total": 7,
+        "fully_mapped": 2,
+        "partially_mapped": 0,
+        "unmapped": 5
+      },
+      {
+        "group": "z_compress",
+        "total": 10,
+        "fully_mapped": 6,
+        "partially_mapped": 0,
+        "unmapped": 4
+      },
+      {
+        "group": "z_crypto",
+        "total": 13,
+        "fully_mapped": 11,
+        "partially_mapped": 0,
+        "unmapped": 2
+      },
+      {
+        "group": "z_float",
+        "total": 9,
+        "fully_mapped": 8,
+        "partially_mapped": 1,
+        "unmapped": 0
+      },
+      {
+        "group": "z_integer",
+        "total": 1,
+        "fully_mapped": 1,
+        "partially_mapped": 0,
+        "unmapped": 0
+      },
+      {
+        "group": "z_load_store",
+        "total": 2,
+        "fully_mapped": 0,
+        "partially_mapped": 0,
+        "unmapped": 2
+      },
+      {
+        "group": "z_security",
+        "total": 3,
+        "fully_mapped": 1,
+        "partially_mapped": 0,
+        "unmapped": 2
+      },
+      {
+        "group": "z_system",
+        "total": 24,
+        "fully_mapped": 3,
+        "partially_mapped": 1,
+        "unmapped": 20
+      },
+      {
+        "group": "z_vector",
+        "total": 28,
+        "fully_mapped": 6,
+        "partially_mapped": 0,
+        "unmapped": 22
+      },
+      {
+        "group": "z_vector_crypto",
+        "total": 17,
+        "fully_mapped": 6,
+        "partially_mapped": 0,
+        "unmapped": 11
+      }
+    ]
+  },
+  "graph": {
+    "stats": {
+      "nodes": 76,
+      "edges": 48,
+      "density": 0.01684,
+      "average_clustering": 0.03094,
+      "communities": 49
+    },
+    "ascii": "EXTENSION OVERLAP GRAPH\n============================\n- A: (no overlaps)\n- C: D[4], F[4]\n- D: Zfa[10], C[4], Zfhmin[2]\n- F: Zfa[7], C[4]\n- H: Svinval[2]\n- I: (no overlaps)\n- M: (no overlaps)\n- Q: Zfa[9], Zfhmin[2]\n- S: (no overlaps)\n- Sdext: (no overlaps)\n- Smrnmi: (no overlaps)\n- Ssctr: (no overlaps)\n- Svinval: H[2]\n- System: (no overlaps)\n- U: (no overlaps)\n- V: (no overlaps)\n- Zabha: Zacas[2]\n- Zacas: Zabha[2]\n- Zalasr: (no overlaps)\n- Zawrs: (no overlaps)\n- Zba: (no overlaps)\n- Zbb: Zbkb[9], Zk[9], Zkn[9], Zks[9]\n- Zbc: Zbkc[2], Zk[2], Zkn[2], Zks[2]\n- Zbkb: Zk[12], Zkn[12], Zks[12], Zbb[9]\n- Zbkc: Zbc[2], Zk[2], Zkn[2], Zks[2]\n- Zbkx: Zk[2], Zkn[2], Zks[2]\n- Zbp: (no overlaps)\n- Zbs: (no overlaps)\n- Zcb: (no overlaps)\n- Zcmop: (no overlaps)\n- Zcmp: (no overlaps)\n- Zcmt: (no overlaps)\n- Zfa: D[10], Q[9], F[7], Zfh[7]\n- Zfbfmin: (no overlaps)\n- Zfh: Zfa[7]\n- Zfhmin: D[2], Q[2]\n- Zibi: (no overlaps)\n- Zicbo: (no overlaps)\n- Zicfiss: (no overlaps)\n- Zicond: (no overlaps)\n- Zicsr: (no overlaps)\n- Zifencei: (no overlaps)\n- Zimop: (no overlaps)\n- Zk: Zkn[41], Zks[16], Zknh[14], Zbkb[12], Zbb[9], Zknd[7], Zkne[6], Zbc[2]\n- Zkn: Zk[41], Zks[16], Zknh[14], Zbkb[12], Zbb[9], Zknd[7], Zkne[6], Zbc[2]\n- Zknd: Zk[7], Zkn[7], Zkne[2]\n- Zkne: Zk[6], Zkn[6], Zknd[2]\n- Zknh: Zk[14], Zkn[14]\n- Zkr: (no overlaps)\n- Zks: Zk[16], Zkn[16], Zbkb[12], Zbb[9], Zbc[2], Zbkc[2], Zbkx[2], Zksed[2]\n- Zksed: Zks[2]\n- Zksh: Zks[2]\n- Zvabd: (no overlaps)\n- Zvbb: Zvkn[9], Zvks[9]\n- Zvbc: (no overlaps)\n- Zvfbdot32f: (no overlaps)\n- Zvfbfmin: (no overlaps)\n- Zvfbfwma: (no overlaps)\n- Zvfofp4min: (no overlaps)\n- Zvfofp8min: (no overlaps)\n- Zvfqbdot8f: (no overlaps)\n- Zvfqldot8f: (no overlaps)\n- Zvfwbdot16bf: (no overlaps)\n- Zvfwldot16bf: (no overlaps)\n- Zvkg: (no overlaps)\n- Zvkn: Zvkned[11], Zvbb[9], Zvks[9], Zvknha[3], Zvknhb[3]\n- Zvkned: Zvkn[11]\n- Zvknha: Zvkn[3], Zvknhb[3]\n- Zvknhb: Zvkn[3], Zvknha[3]\n- Zvks: Zvbb[9], Zvkn[9], Zvksed[3], Zvksh[2]\n- Zvksed: Zvks[3]\n- Zvksh: Zvks[2]\n- Zvqbdot8i: (no overlaps)\n- Zvqdotq: (no overlaps)\n- Zvqldot8i: (no overlaps)\n- Zvzip: (no overlaps)"
+  }
+}
